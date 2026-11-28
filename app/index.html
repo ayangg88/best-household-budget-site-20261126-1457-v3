@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AssignEveryDollar — Zero-Based Household Budget Planner</title>
+<meta name="description" content="A zero-based household budget planner: give every dollar a job, split each paycheck across envelopes, track bills and savings goals. Works offline.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard"><span class="brand-mark">$</span> AssignEveryDollar</a>
+  <nav class="topnav" aria-label="Main">
+    <a class="nav-link" data-view="dashboard" href="#/dashboard">Dashboard</a>
+    <a class="nav-link" data-view="plan" href="#/plan">Plan</a>
+    <a class="nav-link" data-view="transactions" href="#/transactions">Transactions</a>
+    <a class="nav-link" data-view="bills" href="#/bills">Bills</a>
+    <a class="nav-link" data-view="reports" href="#/reports">Reports</a>
+    <a class="nav-link" data-view="goals" href="#/goals">Goals</a>
+  </nav>
+  <span class="household">The Rivera household · Nov 2026</span>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="wrap foot">
+  <span>AssignEveryDollar — every dollar has a job. Demo data for the Rivera family; all figures are computed live from the transactions. Your data stays in this browser (local storage).</span>
+  <button class="btn small" id="reset-demo" type="button">Reset demo data</button>
+</footer>
+<script src="data.js"></script>
+<script src="budget.js"></script>
+<script src="bills.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script>
+document.getElementById("reset-demo").addEventListener("click", function () {
+  state = resetState(); render();
+});
+</script>
+</body>
+</html>

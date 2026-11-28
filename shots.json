@@ -1,0 +1,38 @@
+[
+  {
+    "file": "1-dashboard.jpg",
+    "path": "screenshots/1-dashboard.jpg",
+    "sha256": "aa764c024ac9009d8216f331cfdb7ec64bc3d999722b8e342af34c1d21fca66b",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "2-plan.jpg",
+    "path": "screenshots/2-plan.jpg",
+    "sha256": "529d4eddf5e8e4639122e44b4a00cb72596c0e5288f140c66d790ed4fd739e28",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "3-bills.jpg",
+    "path": "screenshots/3-bills.jpg",
+    "sha256": "118d7b93e766ba5b80eb8dbee898dae8c9d68d7f19c8cd441440de590b15b8f6",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "4-goals-phone.jpg",
+    "path": "screenshots/4-goals-phone.jpg",
+    "sha256": "16af3f08c2d9c8e8ba936dd407a838e62078ffe83fc4de651b41f568518e7ddb",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]
